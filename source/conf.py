@@ -10,6 +10,7 @@ version = "1.0"
 
 extensions = [
     "sphinx_copybutton",
+    "sphinx.ext.mathjax",
 ]
 
 templates_path = ["_templates"]
@@ -25,12 +26,15 @@ html_theme_options = {
     "includehidden": True,
     "titles_only": False,
 }
-html_title = "JLU-TADF-AI 软件使用文档"
+html_title = "JLU-TADF-AI 软件使用说明书"
 html_short_title = "JLU-TADF-AI"
 html_static_path = ["_static"]
 html_logo = "_static/jilin-university-logo.png"
 html_favicon = "_static/jilin-university-logo.png"
 html_css_files = ["custom.css"]
+numfig = True
+numfig_secnum_depth = 0
+numfig_format = {"figure": "\u56fe %s", "table": "\u8868 %s"}
 html_js_files = ["custom.js"]
 html_show_sourcelink = False
 html_show_sphinx = False
