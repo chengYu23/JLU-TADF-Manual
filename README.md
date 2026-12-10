@@ -6,7 +6,7 @@
 
 GitHub Pages 首次部署完成后，可通过以下地址访问：
 
-http://zouly.online/JLU-TADF-Manual/
+https://chengyu23.github.io/JLU-TADF-Manual/
 
 ## 本地构建
 
