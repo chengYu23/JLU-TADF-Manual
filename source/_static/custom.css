@@ -53,6 +53,7 @@ body, .wy-body-for-nav {
   border-left: 3px solid #6fa4d1; border-radius: 3px; background: #eaf1f7;
   color: #173c60; font-weight: 600;
 }
+.wy-menu-vertical li.current { background: var(--primary); color: #edf3f8; }
 .wy-menu-vertical li.current ul { background: rgba(255,255,255,.06); }
 .wy-menu-vertical li.current li a { padding: 7px 10px 7px 29px; color: #e4edf5; }
 .wy-menu-vertical li.current li a:hover { background: #244d73; color: #fff; }
