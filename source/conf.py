@@ -1,6 +1,10 @@
 """Sphinx configuration for the JLU-TADF-AI user documentation."""
 
 from datetime import date
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).parent))
 
 project = "JLU-TADF-AI"
 copyright = f"{date.today().year}, Jilin University"
@@ -11,12 +15,14 @@ version = "1.0"
 extensions = [
     "sphinx_copybutton",
     "sphinx.ext.mathjax",
+    "search_zh",
 ]
 
 templates_path = ["_templates"]
 exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 
 language = "zh_CN"
+html_search_language = "zh"
 html_theme = "sphinx_rtd_theme"
 html_theme_options = {
     "logo_only": False,
