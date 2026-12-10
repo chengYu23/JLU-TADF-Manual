@@ -1,0 +1,10 @@
+# Sphinx build output
+build/
+
+# Local Python tooling
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local QA artifacts and browser profiles
+qa/
